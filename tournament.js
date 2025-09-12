@@ -1,5 +1,5 @@
-const fighters = require('./fighters');
-let weapons = require('./weapons');
+const fighters = require('./tournamnet/src/data/fighters');
+let weapons = require('./tournamnet/src/data/weapons');
 const [Match, ActualFighter, ActualWeapon] = require('./classes');
 const { match } = require('assert');
 
